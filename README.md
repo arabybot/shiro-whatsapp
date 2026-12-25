@@ -27,7 +27,7 @@ Through [JitPack](https://jitpack.io/#arabybot/shiro-whatsapp):
 <dependency>
   <groupId>com.github.arabybot</groupId>
   <artifactId>shiro-whatsapp</artifactId>
-  <version>v1.0.0</version>
+  <version>v1.0.1</version>
 </dependency>
 ```
 
